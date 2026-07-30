@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local demo captures. Mostar2.mov is larger than GitHub's regular 100 MB file limit.
+demo/*.mov
+demo/*.mp4
+
